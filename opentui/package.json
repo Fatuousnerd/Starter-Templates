@@ -15,10 +15,10 @@
 		"@types/bun": "latest"
 	},
 	"peerDependencies": {
-		"typescript": "^7"
+		"typescript": "^7.0.2"
 	},
 	"dependencies": {
-		"@opentui/core": "^0.5.11",
-		"zustand": "^5.0.15"
+		"@opentui/core": "^0.5.17",
+		"zustand": "^5.1.0"
 	}
 }
